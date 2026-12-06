@@ -1,0 +1,29 @@
+# Private Workbench export and academic source materials.
+/emergency_room_database.sql
+/CS388_big_database.sql
+/CS-388_Project_table_creations.sql
+/CS-388_Project_table_inserts.sql
+/CS-388_Project_table_queries.sql
+/docs/er-diagram.png
+/originals/
+*.docx
+*.pptx
+*.pdf
+
+# Local database settings, credentials, and test artifacts.
+/.env
+/.env.*
+/.my.cnf
+/my.ini
+/local-data/
+/tmp/
+/erd-publication-*/
+*.key
+*.pem
+*.log
+
+# Local editor and OS files.
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
